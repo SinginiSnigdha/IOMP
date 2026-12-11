@@ -1,0 +1,4 @@
+SYNTHETIC FORENSIC TEST FILE
+Evidence: EV004
+Case: C001
+Simulated event 4; no real personal information.

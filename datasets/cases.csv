@@ -1,0 +1,4 @@
+case_id,title,status,created_by
+C001,Simulated unauthorized access,active,U001
+C002,Simulated email incident,active,U001
+C003,Simulated data loss,active,U001

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite
+*.db
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+blockchain/cache/
+blockchain/artifacts/
+
+# Secrets & local runtime storage
+.env
+backend/.env
+backend/.dev_keys.json
+backend/test_storage/
+frontend/.env
+storage/encrypted_evidence/*
+storage/temporary_uploads/*
+storage/generated_reports/*
+storage/ipfs_local_blocks/*
+!storage/**/.gitkeep
+

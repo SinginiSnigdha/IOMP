@@ -1,0 +1,160 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="usecase-evidence" name="Use Case Diagram">
+    <mxGraphModel dx="2146" dy="1098" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=center;spacingTop=12;fontStyle=0;fontSize=20;strokeWidth=2;fillColor=default;strokeColor=#111111;" value="&lt;b&gt;Blockchain-Based Digital Evidence Management System&lt;/b&gt;" vertex="1">
+          <mxGeometry height="1040" width="1000" x="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="authbox" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingTop=10;spacingLeft=15;fontStyle=1;fontSize=16;strokeWidth=1.5;" value="1. Authentication" vertex="1">
+          <mxGeometry height="145" width="950" x="325" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="regbox" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingTop=10;spacingLeft=15;fontStyle=1;fontSize=16;strokeWidth=1.5;" value="2. Evidence Registration" vertex="1">
+          <mxGeometry height="315" width="950" x="325" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="custbox" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingTop=10;spacingLeft=15;fontStyle=1;fontSize=16;strokeWidth=1.5;" value="3. Custody Transfer" vertex="1">
+          <mxGeometry height="155" width="950" x="325" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="courtbox" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingTop=10;spacingLeft=15;fontStyle=0;fontSize=16;strokeWidth=1.5;" value="4. Court Verification" vertex="1">
+          <mxGeometry height="315" width="950" x="325" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="actor1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=14;fontStyle=1" value="Evidence Officer&#xa;(Uploader / Investigator)" vertex="1">
+          <mxGeometry height="130" width="70" x="100" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="actor2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=14;fontStyle=1" value="Administrator&#xa;(Manage Users / RBAC)" vertex="1">
+          <mxGeometry height="100" width="70" x="95" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="actor3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=14;fontStyle=1" value="Authorized Custodian&#xa;(Transfer Custody)" vertex="1">
+          <mxGeometry height="100" width="70" x="95" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="actor4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=14;fontStyle=1" value="&lt;span&gt;Court Officer&lt;br&gt;(Verifier)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="130" width="70" x="1370" y="795" as="geometry" />
+        </mxCell>
+        <mxCell id="uc1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=13;fillColor=default;strokeColor=#111111;fontStyle=1" value="Authenticate User&#xa;via MetaMask / RBAC" vertex="1">
+          <mxGeometry height="60" width="175.4" x="550" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="uc2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=default;strokeColor=#111111;fontStyle=1" value="Validate Access&#xa;Permissions" vertex="1">
+          <mxGeometry height="90" width="140" x="835" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="uc3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=default;strokeColor=#111111;fontStyle=1" value="Upload Evidence" vertex="1">
+          <mxGeometry height="70" width="150" x="395" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="uc4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=default;strokeColor=#111111;fontStyle=1" value="Generate SHA-256 Hash" vertex="1">
+          <mxGeometry height="90" width="150" x="650" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="uc5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=default;strokeColor=#111111;fontStyle=1" value="Encrypt Evidence&#xa;using AES-256" vertex="1">
+          <mxGeometry height="90" width="125" x="850" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="uc6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=default;strokeColor=#111111;fontStyle=1" value="Store Encrypted Evidence&#xa;on IPFS" vertex="1">
+          <mxGeometry height="82.5" width="175.4" x="625" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="uc7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=default;strokeColor=#111111;fontStyle=1" value="Generate Merkle Root" vertex="1">
+          <mxGeometry height="100" width="190" x="865" y="432.5" as="geometry" />
+        </mxCell>
+        <mxCell id="uc8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=default;strokeColor=#111111;fontStyle=1" value="Register Hash + CID + Merkle Root&#xa;on Ethereum Smart Contract" vertex="1">
+          <mxGeometry height="115" width="200" x="357.5" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="uc9" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=default;strokeColor=#111111;fontStyle=1" value="Request Custody Transfer" vertex="1">
+          <mxGeometry height="82.5" width="175.4" x="400" y="618.75" as="geometry" />
+        </mxCell>
+        <mxCell id="uc10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=default;strokeColor=#111111;fontStyle=1" value="Validate Authorization&#xa;(RBAC)" vertex="1">
+          <mxGeometry height="90" width="190" x="635" y="618.75" as="geometry" />
+        </mxCell>
+        <mxCell id="uc11" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=default;strokeColor=#111111;fontStyle=1" value="Record Custody Transfer&#xa;on Blockchain" vertex="1">
+          <mxGeometry height="100" width="220" x="940" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="uc12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=default;strokeColor=#111111;fontStyle=1" value="Access Court Verification Portal" vertex="1">
+          <mxGeometry height="115" width="210" x="365" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="uc13" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=default;strokeColor=#111111;fontStyle=1" value="Retrieve Metadata&#xa;(Hash + CID + Merkle Root + Custody History)" vertex="1">
+          <mxGeometry height="82.5" width="185" x="575" y="742.5" as="geometry" />
+        </mxCell>
+        <mxCell id="uc14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=default;strokeColor=#111111;fontStyle=1" value="Retrieve Encrypted&#xa;Evidence from IPFS" vertex="1">
+          <mxGeometry height="70" width="150" x="1055" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="uc15" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=default;strokeColor=#111111;fontStyle=1" value="Decrypt Evidence and&#xa;Recalculate SHA-256" vertex="1">
+          <mxGeometry height="90" width="150" x="865" y="815" as="geometry" />
+        </mxCell>
+        <mxCell id="uc16" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=default;strokeColor=#111111;fontStyle=1" value="Verify Merkle Proof and&#xa;Custody History" vertex="1">
+          <mxGeometry height="82.5" width="120" x="1000" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="uc17" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=default;strokeColor=#111111;fontStyle=1" value="Display Verification Result" vertex="1">
+          <mxGeometry height="82.5" width="170" x="645" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" edge="1" parent="1" source="actor1" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fontStyle=1" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" edge="1" parent="1" source="actor1" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fontStyle=1" target="uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" edge="1" parent="1" source="actor1" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fontStyle=1" target="uc8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" edge="1" parent="1" source="actor2" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fontStyle=1" target="uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" edge="1" parent="1" source="actor3" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fontStyle=1" target="uc9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" edge="1" parent="1" source="actor4" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fillColor=default;fontStyle=1" target="uc12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" edge="1" parent="1" source="actor4" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fillColor=default;fontStyle=1" target="uc13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" edge="1" parent="1" source="actor4" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fillColor=default;fontStyle=1" target="uc16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a9" edge="1" parent="1" source="actor4" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fillColor=default;fontStyle=1" target="uc17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i1" edge="1" parent="1" source="uc1" style="dashed=1;endArrow=open;endFill=0;html=1;fontSize=11;strokeColor=#444444;fillColor=default;fontStyle=1" target="uc2" value="&amp;lt;include&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i2" edge="1" parent="1" source="uc3" style="dashed=1;endArrow=open;endFill=0;html=1;fontSize=11;strokeColor=#444444;fillColor=default;fontStyle=1" target="uc4" value="&amp;lt;include&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i3" edge="1" parent="1" source="uc3" style="dashed=1;endArrow=open;endFill=0;html=1;fontSize=11;strokeColor=#444444;fillColor=default;fontStyle=1" target="uc5" value="&amp;lt;include&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i4" edge="1" parent="1" source="uc3" style="dashed=1;endArrow=open;endFill=0;html=1;fontSize=11;strokeColor=#444444;fillColor=default;fontStyle=1" target="uc6" value="&amp;lt;include&amp;gt;">
+          <mxGeometry relative="1" x="0.093" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i5" edge="1" parent="1" source="uc3" style="dashed=1;endArrow=open;endFill=0;html=1;fontSize=11;strokeColor=#444444;fillColor=default;fontStyle=1" target="uc8" value="&amp;lt;include&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i6" edge="1" parent="1" source="uc8" style="dashed=1;endArrow=open;endFill=0;html=1;fontSize=11;strokeColor=#444444;fillColor=default;fontStyle=1" target="uc7" value="&amp;lt;include&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i7" edge="1" parent="1" source="uc9" style="dashed=1;endArrow=open;endFill=0;html=1;fontSize=11;strokeColor=#444444;fillColor=default;fontStyle=1" target="uc10" value="&amp;lt;include&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i8" edge="1" parent="1" source="uc10" style="dashed=1;endArrow=open;endFill=0;html=1;fontSize=11;strokeColor=#444444;fillColor=default;fontStyle=1" target="uc11" value="&amp;lt;include&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i9" edge="1" parent="1" source="uc12" style="dashed=1;endArrow=open;endFill=0;html=1;fontSize=11;strokeColor=#444444;fillColor=default;fontStyle=1" target="uc13" value="&amp;lt;include&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i10" edge="1" parent="1" source="uc13" style="dashed=1;endArrow=open;endFill=0;html=1;fontSize=11;strokeColor=#444444;fillColor=default;fontStyle=1" target="uc14" value="&amp;lt;include&amp;gt;">
+          <mxGeometry relative="1" x="0.0173" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i11" edge="1" parent="1" source="uc13" style="dashed=1;endArrow=open;endFill=0;html=1;fontSize=11;strokeColor=#444444;fillColor=default;fontStyle=1" target="uc15" value="&amp;lt;include&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i12" edge="1" parent="1" source="uc13" style="dashed=1;endArrow=open;endFill=0;html=1;fontSize=11;strokeColor=#444444;fillColor=default;fontStyle=1" target="uc16" value="&amp;lt;include&amp;gt;">
+          <mxGeometry relative="1" x="-0.0022" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i13" edge="1" parent="1" source="uc17" style="dashed=1;endArrow=open;endFill=0;html=1;fontSize=11;strokeColor=#444444;fillColor=default;fontStyle=1" target="uc13" value="&amp;lt;include&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-10-16T17:45:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="evidence-usecase" name="Use Case Diagram">
+    <mxGraphModel dx="1400" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="boundary" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="40" width="1110" height="650" as="geometry"/>
+        </mxCell>
+        <mxCell id="title_top" value="&lt;b&gt;Blockchain-Based Digital Evidence Management System&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="250" y="0" width="900" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="title_inside" value="&lt;b&gt;Blockchain-Based Digital Evidence Management System&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="340" y="42" width="760" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="officer" value="Evidence Officer" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;align=center;strokeColor=#000000;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="25" y="220" width="100" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="custodian" value="Custodian" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;align=center;strokeColor=#000000;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="25" y="340" width="100" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="court" value="Court Officer" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;align=center;strokeColor=#000000;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="25" y="465" width="100" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin" value="Administrator" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;align=center;strokeColor=#000000;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1290" y="350" width="100" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="upload" value="Upload Evidence" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#666666;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="225" y="245" width="150" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="auth" value="Authenticate User&lt;br&gt;(MetaMask / RBAC)" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#666666;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="205" y="325" width="190" height="54" as="geometry"/>
+        </mxCell>
+        <mxCell id="transfer" value="Transfer Evidence Custody" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#666666;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="195" y="410" width="195" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="verify" value="Verify Evidence Integrity&lt;br&gt;and Custody History" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#666666;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="185" y="515" width="215" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="register" value="Register Evidence&lt;br&gt;on Ethereum Blockchain" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#666666;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="545" y="80" width="230" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="ipfs" value="Store Evidence&lt;br&gt;on IPFS" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#666666;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="590" y="165" width="145" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="encrypt" value="Encrypt Evidence&lt;br&gt;(AES-256)" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#666666;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="570" y="250" width="165" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="hash" value="Generate SHA-256 Hash" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#666666;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="560" y="335" width="180" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="custody_record" value="Record Custody Transfer&lt;br&gt;on Blockchain" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#666666;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="545" y="415" width="220" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="result" value="Display Verification Result" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#666666;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="555" y="525" width="210" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="merkle" value="Generate Merkle Root" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#666666;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="900" y="80" width="190" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="users" value="Manage Users&lt;br&gt;(RBAC)" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#666666;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="900" y="175" width="190" height="54" as="geometry"/>
+        </mxCell>
+        <mxCell id="contracts" value="Manage Smart Contracts" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#666666;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="875" y="270" width="230" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="logs" value="Monitor System Logs&lt;br&gt;and Transactions" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#666666;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="875" y="365" width="230" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="reports" value="View System Status&lt;br&gt;and Reports" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#666666;fillColor=#ffffff;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="885" y="475" width="210" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="a1" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="officer" target="upload">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a2" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="officer" target="auth">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a3" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="custodian" target="auth">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a4" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="custodian" target="transfer">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a5" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="court" target="auth">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a6" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="court" target="verify">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a7" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="admin" target="users">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a8" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="admin" target="contracts">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a9" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="admin" target="logs">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a10" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="admin" target="reports">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="i1" value="«include»" style="dashed=1;endArrow=open;endFill=0;html=1;rounded=0;strokeColor=#333333;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="upload" target="register">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="i2" value="«include»" style="dashed=1;endArrow=open;endFill=0;html=1;rounded=0;strokeColor=#333333;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="upload" target="ipfs">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="i3" value="«include»" style="dashed=1;endArrow=open;endFill=0;html=1;rounded=0;strokeColor=#333333;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="upload" target="encrypt">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="i4" value="«include»" style="dashed=1;endArrow=open;endFill=0;html=1;rounded=0;strokeColor=#333333;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="upload" target="hash">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="i5" value="«include»" style="dashed=1;endArrow=open;endFill=0;html=1;rounded=0;strokeColor=#333333;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="register" target="merkle">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="i6" value="«include»" style="dashed=1;endArrow=open;endFill=0;html=1;rounded=0;strokeColor=#333333;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="transfer" target="custody_record">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="i7" value="«include»" style="dashed=1;endArrow=open;endFill=0;html=1;rounded=0;strokeColor=#333333;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="verify" target="result">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

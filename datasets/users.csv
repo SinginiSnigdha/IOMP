@@ -1,0 +1,6 @@
+user_id,name,email,role,status
+U001,Demo Admin,demo.admin@example.test,Administrator,approved
+U002,Demo Officer,demo.officer@example.test,Evidence Officer,approved
+U003,Custodian One,custodian.one@example.test,Authorized Custodian,approved
+U004,Custodian Two,custodian.two@example.test,Authorized Custodian,approved
+U005,Demo Court,demo.court@example.test,Court Officer,approved

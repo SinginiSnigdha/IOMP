@@ -1,0 +1,253 @@
+<mxfile host="app.diagrams.net" pages="3">
+  <diagram id="context" name="DFD Level 0 - Context">
+    <mxGraphModel dx="1355" dy="693" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" parent="1" style="text;html=1;align=center;fontStyle=1;fontSize=22;" value="DFD Level 0: Context Diagram" vertex="1">
+          <mxGeometry height="45" width="650" x="430" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="off" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=14;" value="Evidence Officer" vertex="1">
+          <mxGeometry height="80" width="210" x="90" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="cust" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=14;" value="Authorized Custodian" vertex="1">
+          <mxGeometry height="80" width="210" x="90" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="court" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=14;" value="Court Officer" vertex="1">
+          <mxGeometry height="80" width="210" x="1200" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=14;" value="Administrator" vertex="1">
+          <mxGeometry height="80" width="210" x="1200" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="sys" parent="1" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=14;" value="0.0 Digital Evidence Management System" vertex="1">
+          <mxGeometry height="150" width="430" x="530" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="off" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" target="sys" value="Evidence file, wallet signature">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="sys" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" target="off" value="Evidence ID, registration status">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="cust" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" target="sys" value="Custody transfer request">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="sys" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" target="cust" value="Transfer outcome / history">
+          <mxGeometry relative="1" x="-0.1905" y="25" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="court" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" target="sys" value="Evidence verification request">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="sys" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" target="court" value="Integrity and custody report">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="admin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" target="sys" value="Role / permission updates">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="sys" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" target="admin" value="Access status / audit information">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="level1" name="DFD Level 1 - Main Processes">
+    <mxGraphModel page="1" pageWidth="1600" pageHeight="1100" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" value="DFD Level 1: Main Processes and Data Stores" style="text;html=1;align=center;fontStyle=1;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry x="370" y="20" width="800" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="off" value="Evidence Officer" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#B58D36;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="45" y="155" width="180" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="cust" value="Authorized Custodian" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#B58D36;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="45" y="630" width="180" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="court" value="Court Officer" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#B58D36;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="645" width="180" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" value="Administrator" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#B58D36;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="130" width="180" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" value="1.0 Authenticate and Authorize" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#4276AD;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="340" y="125" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ingest" value="2.0 Process and Register Evidence" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#4276AD;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="340" y="340" width="260" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="transfer" value="3.0 Enforce Custody Transfer" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#4276AD;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="340" y="630" width="260" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="verify" value="4.0 Verify Evidence for Court" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#4276AD;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="940" y="625" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="users" value="D1 User / RBAC Records" style="shape=partialRectangle;left=0;right=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#50874A;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="950" y="120" width="250" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="metadata" value="D2 Evidence Metadata" style="shape=partialRectangle;left=0;right=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#50874A;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="950" y="300" width="250" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="ipfs" value="D3 IPFS Encrypted Evidence" style="shape=partialRectangle;left=0;right=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#50874A;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="950" y="420" width="250" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="chain" value="D4 Ethereum Registry / Custody Ledger" style="shape=partialRectangle;left=0;right=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#50874A;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="950" y="515" width="250" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="Wallet signature / login" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="off" target="auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="Role and permission changes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="admin" target="auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" value="Read / update role data" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="auth" target="users">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" value="Role permissions" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="users" target="auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" value="Authorization result" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="auth" target="off">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" value="Evidence file + case details" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="off" target="ingest">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" value="Authorized session / role" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="auth" target="ingest">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" value="AES-256 encrypted file" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="ingest" target="ipfs">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" value="IPFS CID" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="ipfs" target="ingest">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" value="Hash, CID, Merkle root, case details" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="ingest" target="metadata">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" value="Registration transaction / commitments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="ingest" target="chain">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" value="Transaction receipt / evidence ID" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="chain" target="ingest">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e27" value="Registration confirmation" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="ingest" target="off">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e28" value="Custody transfer request" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="cust" target="transfer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e29" value="Role / access policy" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="users" target="transfer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e30" value="Current custodian / status" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="chain" target="transfer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e31" value="Authorized transfer transaction" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="transfer" target="chain">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e32" value="Transfer decision / receipt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="transfer" target="cust">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e33" value="Evidence ID / verification request" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="court" target="verify">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" value="Hash, CID, Merkle root" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="metadata" target="verify">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e35" value="Encrypted evidence bytes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="ipfs" target="verify">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e36" value="Registered hash, Merkle root, custody events" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="chain" target="verify">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e37" value="Verification result / custody report" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="verify" target="court">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="level2" name="DFD Level 2 - Evidence Registration">
+    <mxGraphModel page="1" pageWidth="1600" pageHeight="1100" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" value="DFD Level 2: Evidence Registration Decomposition" style="text;html=1;align=center;fontStyle=1;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry x="360" y="20" width="850" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="off" value="Evidence Officer" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#B58D36;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="45" y="350" width="200" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="validate" value="2.1 Validate File and Access" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#4276AD;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="320" y="120" width="245" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="hash" value="2.2 Generate SHA-256 Hash" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#4276AD;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="320" y="265" width="245" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="encrypt" value="2.3 Encrypt with AES-256" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#4276AD;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="320" y="415" width="245" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="store" value="2.4 Upload to IPFS" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#4276AD;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="650" y="415" width="245" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="merkle" value="2.5 Calculate Merkle Root" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#4276AD;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="650" y="265" width="245" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="register" value="2.6 Register on Ethereum" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#4276AD;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="970" y="265" width="245" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="meta" value="D2 Evidence Metadata" style="shape=partialRectangle;left=0;right=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#50874A;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="970" y="90" width="245" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="ipfs" value="D3 IPFS Encrypted Evidence" style="shape=partialRectangle;left=0;right=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#50874A;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="970" y="475" width="245" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="chain" value="D4 Ethereum Registry" style="shape=partialRectangle;left=0;right=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#50874A;strokeWidth=1.5;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="970" y="650" width="245" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="File, case data, identity" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="off" target="validate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="Validated original file" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="validate" target="hash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="Original file + SHA-256 digest" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="hash" target="encrypt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="Ciphertext (keys kept off-chain)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="encrypt" target="store">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" value="Encrypted file" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="store" target="ipfs">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" value="CID" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="ipfs" target="store">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" value="Evidence digest" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="hash" target="merkle">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" value="Merkle root" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="merkle" target="register">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" value="IPFS CID" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="store" target="register">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" value="SHA-256 digest" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="hash" target="register">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" value="Hash, CID, root, owner + transaction" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="register" target="chain">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" value="Transaction receipt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="chain" target="register">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" value="Evidence ID, hash, CID, root, status" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="register" target="meta">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" value="Registration status / evidence ID" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;" edge="1" parent="1" source="register" target="off">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

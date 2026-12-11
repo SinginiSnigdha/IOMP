@@ -1,0 +1,111 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Activity Diagram" id="0xS0E19Eri6GVlmPvy7M">
+    <mxGraphModel dx="1028" dy="1742" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-134" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=22;" value="Class Diagram: Blockchain-Based Digital Evidence Management System" vertex="1">
+          <mxGeometry height="40" width="1160" x="180" y="-170" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-135" parent="1" style="swimlane;html=1;startSize=28;horizontal=0;rounded=0;container=1;collapsible=0;childLayout=stackLayout;resizeLast=1;whiteSpace=wrap;fontSize=13;rotation=90;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;User&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp;- userId: String&lt;br&gt; - walletAddress: String&lt;br&gt; - role: Role&lt;br&gt; - isActive: Boolean&lt;/div&gt;&lt;div&gt;+ authenticate(): Boolean&lt;br&gt;+ hasPermission(action: String): Boolean&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="240" width="190" x="75" y="-115" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-136" parent="1" style="swimlane;html=1;startSize=28;horizontal=0;rounded=0;container=1;collapsible=0;childLayout=stackLayout;resizeLast=1;whiteSpace=wrap;fontSize=13;rotation=90;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;EvidenceOfficer&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ uploadEvidence(file): Evidence&lt;br&gt;+ registerEvidence(evidenceId): Boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="270" width="70" x="510" y="-150" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-137" parent="1" style="swimlane;html=1;startSize=28;horizontal=0;rounded=0;container=1;collapsible=0;childLayout=stackLayout;resizeLast=1;whiteSpace=wrap;fontSize=13;rotation=90;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;AuthorizedCustodian&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ requestCustodyTransfer(evidenceId, toUserId): Boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="360" width="80" x="140" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-138" parent="1" style="swimlane;html=1;startSize=28;horizontal=0;rounded=0;container=1;collapsible=0;childLayout=stackLayout;resizeLast=1;whiteSpace=wrap;fontSize=13;rotation=90;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;CourtOfficer&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ verifyEvidence(evidenceId): VerificationResult&lt;br&gt;+ viewCustodyHistory(evidenceId): List&lt;/div&gt;" vertex="1">
+          <mxGeometry height="270" width="90" x="310" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-139" parent="1" style="swimlane;html=1;startSize=28;horizontal=0;rounded=0;container=1;collapsible=0;childLayout=stackLayout;resizeLast=1;whiteSpace=wrap;fontSize=13;rotation=90;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Evidence&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp;- evidenceId: String&lt;br&gt; - fileName: String&lt;br&gt; - sha256Hash: String&lt;br&gt; - ipfsCID: String&lt;br&gt; - merkleRoot: String&lt;br&gt; - status: EvidenceStatus&lt;br&gt; - createdAt: DateTime&lt;/div&gt;&lt;div&gt;+ calculateHash(): String&lt;br&gt;+ updateStatus(status): void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="300" width="190" x="845" y="-145" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-140" parent="1" style="swimlane;html=1;startSize=28;horizontal=0;rounded=0;container=1;collapsible=0;childLayout=stackLayout;resizeLast=1;whiteSpace=wrap;fontSize=12;rotation=90;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;EncryptionService&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp;- algorithm: String = AES-256&lt;/div&gt;&lt;div&gt;+ encrypt(file, key): Bytes&lt;br&gt;+ decrypt(data, key): Bytes&lt;/div&gt;" vertex="1">
+          <mxGeometry height="320" width="110" x="1345" y="-225" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-141" parent="1" style="swimlane;html=1;startSize=28;horizontal=0;rounded=0;container=1;collapsible=0;childLayout=stackLayout;resizeLast=1;whiteSpace=wrap;fontSize=13;rotation=90;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;HashService&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp;- algorithm: String = SHA-256&lt;/div&gt;&lt;div&gt;+ generateHash(data): String&lt;br&gt;+ verifyHash(data, expectedHash): Boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="260" width="100" x="880" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-142" parent="1" style="swimlane;html=1;startSize=28;horizontal=0;rounded=0;container=1;collapsible=0;childLayout=stackLayout;resizeLast=1;whiteSpace=wrap;fontSize=13;rotation=90;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;EvidenceSmartContract&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;- contractAddress: String&lt;br&gt; - networkId: Integer&lt;/div&gt;&lt;div&gt;+ registerEvidence(hash, cid, root): TxReceipt&lt;br&gt;+ transferCustody(evidenceId, to): TxReceipt&lt;br&gt;+ getEvidence(evidenceId): EvidenceRecord&lt;br&gt;+ getCustodyHistory(evidenceId): List&lt;/div&gt;" vertex="1">
+          <mxGeometry height="280" width="170" x="1295" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-143" parent="1" style="swimlane;html=1;startSize=28;horizontal=0;rounded=0;container=1;collapsible=0;childLayout=stackLayout;resizeLast=1;whiteSpace=wrap;fontSize=13;rotation=90;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;CustodyRecord&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- recordId: String&lt;/span&gt;&lt;/div&gt;&lt;div&gt; - evidenceId: String&lt;br&gt; - fromUserId: String&lt;br&gt; - toUserId: String&lt;br&gt; - timestamp: DateTime&lt;br&gt; - txHash: String&lt;/div&gt;&lt;div&gt;+ validateTransfer(): Boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="190" width="170" x="1300" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-144" parent="1" style="swimlane;html=1;startSize=28;horizontal=0;rounded=0;container=1;collapsible=0;childLayout=stackLayout;resizeLast=1;whiteSpace=wrap;fontSize=13;rotation=90;direction=east;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;VerificationService&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;+ verifyEvidence(evidenceId): VerificationResult&lt;br&gt;+ verifyMerkleProof(evidenceId): Boolean&lt;br&gt;+ verifyCustodyHistory(evidenceId): Boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="320" width="125" x="457.5" y="2.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-145" parent="1" style="swimlane;html=1;startSize=28;horizontal=0;rounded=0;container=1;collapsible=0;childLayout=stackLayout;resizeLast=1;whiteSpace=wrap;fontSize=13;rotation=90;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;VerificationResult&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp;- evidenceId: String&lt;br&gt; - hashValid: Boolean&lt;br&gt; - merkleProofValid: Boolean&lt;br&gt; - custodyValid: Boolean&lt;br&gt; - blockchainRecordValid: Boolean&lt;br&gt; - verifiedAt: DateTime&lt;/div&gt;&lt;div&gt;+ isValid(): Boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="245" width="160" x="752.5" y="467.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-146" edge="1" parent="1" source="fpKvqIZt-jz8A5YCvp83-136" style="endArrow=block;endFill=0;html=1;fontSize=13;" target="fpKvqIZt-jz8A5YCvp83-135" value="generalization">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-147" edge="1" parent="1" source="fpKvqIZt-jz8A5YCvp83-137" style="endArrow=block;endFill=0;html=1;fontSize=13;" target="fpKvqIZt-jz8A5YCvp83-135" value="generalization">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-148" edge="1" parent="1" source="fpKvqIZt-jz8A5YCvp83-138" style="endArrow=block;endFill=0;html=1;fontSize=13;" target="fpKvqIZt-jz8A5YCvp83-135" value="generalization">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-149" edge="1" parent="1" source="fpKvqIZt-jz8A5YCvp83-136" style="endArrow=none;html=1;fontSize=13;" target="fpKvqIZt-jz8A5YCvp83-139" value="uploads / registers">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-150" edge="1" parent="1" source="fpKvqIZt-jz8A5YCvp83-139" style="endArrow=none;html=1;fontSize=13;dashed=1;" target="fpKvqIZt-jz8A5YCvp83-140" value="encrypts / decrypts">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-151" edge="1" parent="1" source="fpKvqIZt-jz8A5YCvp83-139" style="endArrow=none;html=1;fontSize=13;dashed=1;" target="fpKvqIZt-jz8A5YCvp83-141" value="hashes / verifies">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-152" edge="1" parent="1" source="fpKvqIZt-jz8A5YCvp83-139" style="endArrow=none;html=1;fontSize=13;dashed=1;" target="fpKvqIZt-jz8A5YCvp83-162" value="stores encrypted data">
+          <mxGeometry relative="1" x="0.0429" y="34" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-153" edge="1" parent="1" source="fpKvqIZt-jz8A5YCvp83-139" style="endArrow=none;html=1;fontSize=13;dashed=1;" target="fpKvqIZt-jz8A5YCvp83-164" value="creates / verifies root">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-154" edge="1" parent="1" source="fpKvqIZt-jz8A5YCvp83-139" style="endArrow=none;html=1;fontSize=13;" target="fpKvqIZt-jz8A5YCvp83-142" value="registers / transfers">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-155" edge="1" parent="1" source="fpKvqIZt-jz8A5YCvp83-142" style="endArrow=none;html=1;fontSize=13;" target="fpKvqIZt-jz8A5YCvp83-143" value="records custody events">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-156" edge="1" parent="1" source="fpKvqIZt-jz8A5YCvp83-144" style="endArrow=none;html=1;fontSize=13;" target="fpKvqIZt-jz8A5YCvp83-141" value="uses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-157" edge="1" parent="1" source="fpKvqIZt-jz8A5YCvp83-144" style="endArrow=none;html=1;fontSize=13;" target="fpKvqIZt-jz8A5YCvp83-164" value="uses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-158" edge="1" parent="1" source="fpKvqIZt-jz8A5YCvp83-164" style="endArrow=none;html=1;fontSize=13;" target="fpKvqIZt-jz8A5YCvp83-145" value="produces">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-159" edge="1" parent="1" source="fpKvqIZt-jz8A5YCvp83-138" style="endArrow=none;html=1;fontSize=13;" target="fpKvqIZt-jz8A5YCvp83-144" value="views history">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-160" edge="1" parent="1" source="fpKvqIZt-jz8A5YCvp83-162" style="endArrow=none;html=1;fontSize=13;" target="fpKvqIZt-jz8A5YCvp83-143" value="requests transfer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-161" edge="1" parent="1" source="fpKvqIZt-jz8A5YCvp83-137" style="endArrow=none;html=1;fontSize=13;" target="fpKvqIZt-jz8A5YCvp83-162" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="565" as="sourcePoint" />
+            <mxPoint x="1270" y="529" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-162" parent="1" style="swimlane;html=1;startSize=28;horizontal=0;rounded=0;container=1;collapsible=0;childLayout=stackLayout;resizeLast=1;whiteSpace=wrap;fontSize=13;rotation=90;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;IPFSStorageService&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp;- gatewayUrl: String&lt;/div&gt;&lt;div&gt;+ uploadEncrypted(data): String&lt;br&gt;+ retrieve(cid): Bytes&lt;/div&gt;" vertex="1">
+          <mxGeometry height="240" width="100" x="1120" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-163" edge="1" parent="1" source="fpKvqIZt-jz8A5YCvp83-144" style="endArrow=none;html=1;fontSize=13;" target="fpKvqIZt-jz8A5YCvp83-164" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="569" y="225" as="sourcePoint" />
+            <mxPoint x="875" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fpKvqIZt-jz8A5YCvp83-164" parent="1" style="swimlane;html=1;startSize=28;horizontal=0;rounded=0;container=1;collapsible=0;childLayout=stackLayout;resizeLast=1;whiteSpace=wrap;fontSize=13;rotation=90;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;MerkleTreeService&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ generateRoot(hashes): String&lt;br&gt;+ verifyProof(hash, proof, root): Boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="210" width="100" x="595" y="250" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

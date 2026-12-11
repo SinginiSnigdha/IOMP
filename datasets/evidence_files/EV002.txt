@@ -1,0 +1,4 @@
+SYNTHETIC FORENSIC TEST FILE
+Evidence: EV002
+Case: C002
+Simulated event 2; no real personal information.

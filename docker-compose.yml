@@ -1,0 +1,40 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: forensic-ledger-postgres
+    environment:
+      POSTGRES_DB: forensic_ledger
+      POSTGRES_USER: forensic_user
+      POSTGRES_PASSWORD: change_me_dev_only
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    mem_limit: 512m
+
+  ipfs:
+    image: ipfs/kubo:latest
+    container_name: forensic-ledger-ipfs
+    ports:
+      - "4001:4001"
+      - "5001:5001"
+      - "8080:8080"
+    volumes:
+      - ipfs_data:/data/ipfs
+    mem_limit: 512m
+
+  hardhat:
+    image: node:20-alpine
+    container_name: forensic-ledger-hardhat
+    working_dir: /app
+    volumes:
+      - ./blockchain:/app
+    command: sh -c "npm install && npx hardhat node --hostname 0.0.0.0"
+    ports:
+      - "8545:8545"
+    mem_limit: 512m
+
+volumes:
+  postgres_data:
+  ipfs_data:
+

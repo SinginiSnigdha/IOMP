@@ -1,0 +1,585 @@
+{
+  "users": [
+    {
+      "user_id": "U001",
+      "name": "Demo Admin",
+      "email": "demo.admin@example.test",
+      "role": "Administrator",
+      "status": "approved"
+    },
+    {
+      "user_id": "U002",
+      "name": "Demo Officer",
+      "email": "demo.officer@example.test",
+      "role": "Evidence Officer",
+      "status": "approved"
+    },
+    {
+      "user_id": "U003",
+      "name": "Custodian One",
+      "email": "custodian.one@example.test",
+      "role": "Authorized Custodian",
+      "status": "approved"
+    },
+    {
+      "user_id": "U004",
+      "name": "Custodian Two",
+      "email": "custodian.two@example.test",
+      "role": "Authorized Custodian",
+      "status": "approved"
+    },
+    {
+      "user_id": "U005",
+      "name": "Demo Court",
+      "email": "demo.court@example.test",
+      "role": "Court Officer",
+      "status": "approved"
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "C001",
+      "title": "Simulated unauthorized access",
+      "status": "active",
+      "created_by": "U001"
+    },
+    {
+      "case_id": "C002",
+      "title": "Simulated email incident",
+      "status": "active",
+      "created_by": "U001"
+    },
+    {
+      "case_id": "C003",
+      "title": "Simulated data loss",
+      "status": "active",
+      "created_by": "U001"
+    }
+  ],
+  "case_assignments": [
+    {
+      "case_id": "C001",
+      "user_id": "U001"
+    },
+    {
+      "case_id": "C001",
+      "user_id": "U002"
+    },
+    {
+      "case_id": "C001",
+      "user_id": "U003"
+    },
+    {
+      "case_id": "C001",
+      "user_id": "U004"
+    },
+    {
+      "case_id": "C001",
+      "user_id": "U005"
+    },
+    {
+      "case_id": "C002",
+      "user_id": "U001"
+    },
+    {
+      "case_id": "C002",
+      "user_id": "U002"
+    },
+    {
+      "case_id": "C002",
+      "user_id": "U003"
+    },
+    {
+      "case_id": "C002",
+      "user_id": "U004"
+    },
+    {
+      "case_id": "C002",
+      "user_id": "U005"
+    },
+    {
+      "case_id": "C003",
+      "user_id": "U001"
+    },
+    {
+      "case_id": "C003",
+      "user_id": "U002"
+    },
+    {
+      "case_id": "C003",
+      "user_id": "U003"
+    },
+    {
+      "case_id": "C003",
+      "user_id": "U004"
+    },
+    {
+      "case_id": "C003",
+      "user_id": "U005"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "EV001",
+      "case_id": "C001",
+      "filename": "EV001.txt",
+      "sha256": "75a3037c7da70342ea533efde37ff5934a70c0313db6851ae577dc69fa4906a4",
+      "current_custodian": "U003",
+      "status": "local_test",
+      "ipfs_cid": null,
+      "blockchain_tx": null
+    },
+    {
+      "evidence_id": "EV002",
+      "case_id": "C002",
+      "filename": "EV002.txt",
+      "sha256": "8b3fff1c19b38530ba5805b574cb3e86175ec63da5de5a63957d72f61b34495b",
+      "current_custodian": "U003",
+      "status": "local_test",
+      "ipfs_cid": null,
+      "blockchain_tx": null
+    },
+    {
+      "evidence_id": "EV003",
+      "case_id": "C003",
+      "filename": "EV003.txt",
+      "sha256": "053021119a8d75924661a13fc41ee6a3955f9c9894801c55b0880e25e3ca06a5",
+      "current_custodian": "U004",
+      "status": "local_test",
+      "ipfs_cid": null,
+      "blockchain_tx": null
+    },
+    {
+      "evidence_id": "EV004",
+      "case_id": "C001",
+      "filename": "EV004.txt",
+      "sha256": "36863954ef419699be8705ddbd43e178fb6399af3f574f2ba62789a4e051d2b9",
+      "current_custodian": "U003",
+      "status": "local_test",
+      "ipfs_cid": null,
+      "blockchain_tx": null
+    },
+    {
+      "evidence_id": "EV005",
+      "case_id": "C002",
+      "filename": "EV005.txt",
+      "sha256": "9b0ec7b235b12fa95689cb9572fd23f8cfd468288a9495727573e04db599e2ac",
+      "current_custodian": "U003",
+      "status": "local_test",
+      "ipfs_cid": null,
+      "blockchain_tx": null
+    },
+    {
+      "evidence_id": "EV006",
+      "case_id": "C003",
+      "filename": "EV006.txt",
+      "sha256": "6937452b1176f48baba40c12bbe78491070a4818cfbdbf316abe39ffb1477a2d",
+      "current_custodian": "U004",
+      "status": "local_test",
+      "ipfs_cid": null,
+      "blockchain_tx": null
+    },
+    {
+      "evidence_id": "EV007",
+      "case_id": "C001",
+      "filename": "EV007.txt",
+      "sha256": "3ea4979e3f8eac6d8a8e13ceb4ee4aa82d68c01ad2bdd3b602dc6c426be1f534",
+      "current_custodian": "U003",
+      "status": "local_test",
+      "ipfs_cid": null,
+      "blockchain_tx": null
+    },
+    {
+      "evidence_id": "EV008",
+      "case_id": "C002",
+      "filename": "EV008.txt",
+      "sha256": "f7baeda361392400ae902f56d9f3b8c08156e829c5bf611158b553aa12f8e335",
+      "current_custodian": "U003",
+      "status": "local_test",
+      "ipfs_cid": null,
+      "blockchain_tx": null
+    },
+    {
+      "evidence_id": "EV009",
+      "case_id": "C003",
+      "filename": "EV009.txt",
+      "sha256": "e1ef3043beff30316f85822b06097008be84047538326c6c06a25a7a7f6ca1a5",
+      "current_custodian": "U004",
+      "status": "local_test",
+      "ipfs_cid": null,
+      "blockchain_tx": null
+    },
+    {
+      "evidence_id": "EV010",
+      "case_id": "C001",
+      "filename": "EV010.txt",
+      "sha256": "6b10460bf9d46af8775eeff719c09581573c8b3e90d204a7b4e8dd739a2d1ab2",
+      "current_custodian": "U003",
+      "status": "local_test",
+      "ipfs_cid": null,
+      "blockchain_tx": null
+    },
+    {
+      "evidence_id": "EV011",
+      "case_id": "C002",
+      "filename": "EV011.txt",
+      "sha256": "cac35b38babae8a49a575cb22ff0bbb1d93ddb152037c8683b9a9de3c1c97c65",
+      "current_custodian": "U003",
+      "status": "local_test",
+      "ipfs_cid": null,
+      "blockchain_tx": null
+    },
+    {
+      "evidence_id": "EV012",
+      "case_id": "C003",
+      "filename": "EV012.txt",
+      "sha256": "5da21e768f9300ab0be30abfb5038f5ab453927f463ca8b64cbddb2bfa80ccee",
+      "current_custodian": "U004",
+      "status": "local_test",
+      "ipfs_cid": null,
+      "blockchain_tx": null
+    },
+    {
+      "evidence_id": "EV013",
+      "case_id": "C001",
+      "filename": "EV013.txt",
+      "sha256": "5e93cf61a1f7b68e4c2cb36723b02d3da7f00097b2bf8e76327c5fa2978c06ac",
+      "current_custodian": "U003",
+      "status": "local_test",
+      "ipfs_cid": null,
+      "blockchain_tx": null
+    },
+    {
+      "evidence_id": "EV014",
+      "case_id": "C002",
+      "filename": "EV014.txt",
+      "sha256": "461f8eb84f4969d9fddaa63824144a9e7efa34351ad487f142f9d6054cab42c7",
+      "current_custodian": "U003",
+      "status": "local_test",
+      "ipfs_cid": null,
+      "blockchain_tx": null
+    },
+    {
+      "evidence_id": "EV015",
+      "case_id": "C003",
+      "filename": "EV015.txt",
+      "sha256": "1071c52ddc72536f0e4d3129f23917b5fecea9172fdd7a6d83c94fa34651e81a",
+      "current_custodian": "U004",
+      "status": "local_test",
+      "ipfs_cid": null,
+      "blockchain_tx": null
+    }
+  ],
+  "custody_events": [
+    {
+      "event_id": "EV001-1",
+      "evidence_id": "EV001",
+      "event": "local_registration",
+      "actor": "U003",
+      "timestamp": "2026-12-01T09:00:00Z"
+    },
+    {
+      "event_id": "EV002-1",
+      "evidence_id": "EV002",
+      "event": "local_registration",
+      "actor": "U003",
+      "timestamp": "2026-12-01T09:00:00Z"
+    },
+    {
+      "event_id": "EV003-1",
+      "evidence_id": "EV003",
+      "event": "local_registration",
+      "actor": "U003",
+      "timestamp": "2026-12-01T09:00:00Z"
+    },
+    {
+      "event_id": "EV003-2",
+      "evidence_id": "EV003",
+      "event": "transfer_requested",
+      "actor": "U003",
+      "timestamp": "2026-12-01T11:00:00Z"
+    },
+    {
+      "event_id": "EV003-3",
+      "evidence_id": "EV003",
+      "event": "transfer_authorized",
+      "actor": "U001",
+      "timestamp": "2026-12-01T12:00:00Z"
+    },
+    {
+      "event_id": "EV003-4",
+      "evidence_id": "EV003",
+      "event": "transfer_accepted",
+      "actor": "U004",
+      "timestamp": "2026-12-01T13:00:00Z"
+    },
+    {
+      "event_id": "EV004-1",
+      "evidence_id": "EV004",
+      "event": "local_registration",
+      "actor": "U003",
+      "timestamp": "2026-12-01T09:00:00Z"
+    },
+    {
+      "event_id": "EV005-1",
+      "evidence_id": "EV005",
+      "event": "local_registration",
+      "actor": "U003",
+      "timestamp": "2026-12-01T09:00:00Z"
+    },
+    {
+      "event_id": "EV006-1",
+      "evidence_id": "EV006",
+      "event": "local_registration",
+      "actor": "U003",
+      "timestamp": "2026-12-01T09:00:00Z"
+    },
+    {
+      "event_id": "EV006-2",
+      "evidence_id": "EV006",
+      "event": "transfer_requested",
+      "actor": "U003",
+      "timestamp": "2026-12-01T11:00:00Z"
+    },
+    {
+      "event_id": "EV006-3",
+      "evidence_id": "EV006",
+      "event": "transfer_authorized",
+      "actor": "U001",
+      "timestamp": "2026-12-01T12:00:00Z"
+    },
+    {
+      "event_id": "EV006-4",
+      "evidence_id": "EV006",
+      "event": "transfer_accepted",
+      "actor": "U004",
+      "timestamp": "2026-12-01T13:00:00Z"
+    },
+    {
+      "event_id": "EV007-1",
+      "evidence_id": "EV007",
+      "event": "local_registration",
+      "actor": "U003",
+      "timestamp": "2026-12-01T09:00:00Z"
+    },
+    {
+      "event_id": "EV008-1",
+      "evidence_id": "EV008",
+      "event": "local_registration",
+      "actor": "U003",
+      "timestamp": "2026-12-01T09:00:00Z"
+    },
+    {
+      "event_id": "EV009-1",
+      "evidence_id": "EV009",
+      "event": "local_registration",
+      "actor": "U003",
+      "timestamp": "2026-12-01T09:00:00Z"
+    },
+    {
+      "event_id": "EV009-2",
+      "evidence_id": "EV009",
+      "event": "transfer_requested",
+      "actor": "U003",
+      "timestamp": "2026-12-01T11:00:00Z"
+    },
+    {
+      "event_id": "EV009-3",
+      "evidence_id": "EV009",
+      "event": "transfer_authorized",
+      "actor": "U001",
+      "timestamp": "2026-12-01T12:00:00Z"
+    },
+    {
+      "event_id": "EV009-4",
+      "evidence_id": "EV009",
+      "event": "transfer_accepted",
+      "actor": "U004",
+      "timestamp": "2026-12-01T13:00:00Z"
+    },
+    {
+      "event_id": "EV010-1",
+      "evidence_id": "EV010",
+      "event": "local_registration",
+      "actor": "U003",
+      "timestamp": "2026-12-01T09:00:00Z"
+    },
+    {
+      "event_id": "EV011-1",
+      "evidence_id": "EV011",
+      "event": "local_registration",
+      "actor": "U003",
+      "timestamp": "2026-12-01T09:00:00Z"
+    },
+    {
+      "event_id": "EV012-1",
+      "evidence_id": "EV012",
+      "event": "local_registration",
+      "actor": "U003",
+      "timestamp": "2026-12-01T09:00:00Z"
+    },
+    {
+      "event_id": "EV012-2",
+      "evidence_id": "EV012",
+      "event": "transfer_requested",
+      "actor": "U003",
+      "timestamp": "2026-12-01T11:00:00Z"
+    },
+    {
+      "event_id": "EV012-3",
+      "evidence_id": "EV012",
+      "event": "transfer_authorized",
+      "actor": "U001",
+      "timestamp": "2026-12-01T12:00:00Z"
+    },
+    {
+      "event_id": "EV012-4",
+      "evidence_id": "EV012",
+      "event": "transfer_accepted",
+      "actor": "U004",
+      "timestamp": "2026-12-01T13:00:00Z"
+    },
+    {
+      "event_id": "EV013-1",
+      "evidence_id": "EV013",
+      "event": "local_registration",
+      "actor": "U003",
+      "timestamp": "2026-12-01T09:00:00Z"
+    },
+    {
+      "event_id": "EV014-1",
+      "evidence_id": "EV014",
+      "event": "local_registration",
+      "actor": "U003",
+      "timestamp": "2026-12-01T09:00:00Z"
+    },
+    {
+      "event_id": "EV015-1",
+      "evidence_id": "EV015",
+      "event": "local_registration",
+      "actor": "U003",
+      "timestamp": "2026-12-01T09:00:00Z"
+    },
+    {
+      "event_id": "EV015-2",
+      "evidence_id": "EV015",
+      "event": "transfer_requested",
+      "actor": "U003",
+      "timestamp": "2026-12-01T11:00:00Z"
+    },
+    {
+      "event_id": "EV015-3",
+      "evidence_id": "EV015",
+      "event": "transfer_authorized",
+      "actor": "U001",
+      "timestamp": "2026-12-01T12:00:00Z"
+    },
+    {
+      "event_id": "EV015-4",
+      "evidence_id": "EV015",
+      "event": "transfer_accepted",
+      "actor": "U004",
+      "timestamp": "2026-12-01T13:00:00Z"
+    }
+  ],
+  "transfers": [
+    {
+      "transfer_id": "T003",
+      "evidence_id": "EV003",
+      "from_user": "U003",
+      "to_user": "U004",
+      "approved_by": "U001",
+      "status": "accepted"
+    },
+    {
+      "transfer_id": "T006",
+      "evidence_id": "EV006",
+      "from_user": "U003",
+      "to_user": "U004",
+      "approved_by": "U001",
+      "status": "accepted"
+    },
+    {
+      "transfer_id": "T009",
+      "evidence_id": "EV009",
+      "from_user": "U003",
+      "to_user": "U004",
+      "approved_by": "U001",
+      "status": "accepted"
+    },
+    {
+      "transfer_id": "T012",
+      "evidence_id": "EV012",
+      "from_user": "U003",
+      "to_user": "U004",
+      "approved_by": "U001",
+      "status": "accepted"
+    },
+    {
+      "transfer_id": "T015",
+      "evidence_id": "EV015",
+      "from_user": "U003",
+      "to_user": "U004",
+      "approved_by": "U001",
+      "status": "accepted"
+    }
+  ],
+  "verifications": [
+    {
+      "verification_id": "V002",
+      "evidence_id": "EV002",
+      "officer": "U005",
+      "computed_sha256": "8b3fff1c19b38530ba5805b574cb3e86175ec63da5de5a63957d72f61b34495b",
+      "result": "hash_match",
+      "blockchain_verified": false
+    },
+    {
+      "verification_id": "V004",
+      "evidence_id": "EV004",
+      "officer": "U005",
+      "computed_sha256": "36863954ef419699be8705ddbd43e178fb6399af3f574f2ba62789a4e051d2b9",
+      "result": "hash_match",
+      "blockchain_verified": false
+    },
+    {
+      "verification_id": "V006",
+      "evidence_id": "EV006",
+      "officer": "U005",
+      "computed_sha256": "6937452b1176f48baba40c12bbe78491070a4818cfbdbf316abe39ffb1477a2d",
+      "result": "hash_match",
+      "blockchain_verified": false
+    },
+    {
+      "verification_id": "V008",
+      "evidence_id": "EV008",
+      "officer": "U005",
+      "computed_sha256": "f7baeda361392400ae902f56d9f3b8c08156e829c5bf611158b553aa12f8e335",
+      "result": "hash_match",
+      "blockchain_verified": false
+    },
+    {
+      "verification_id": "V010",
+      "evidence_id": "EV010",
+      "officer": "U005",
+      "computed_sha256": "6b10460bf9d46af8775eeff719c09581573c8b3e90d204a7b4e8dd739a2d1ab2",
+      "result": "hash_match",
+      "blockchain_verified": false
+    },
+    {
+      "verification_id": "V012",
+      "evidence_id": "EV012",
+      "officer": "U005",
+      "computed_sha256": "5da21e768f9300ab0be30abfb5038f5ab453927f463ca8b64cbddb2bfa80ccee",
+      "result": "hash_match",
+      "blockchain_verified": false
+    },
+    {
+      "verification_id": "V014",
+      "evidence_id": "EV014",
+      "officer": "U005",
+      "computed_sha256": "461f8eb84f4969d9fddaa63824144a9e7efa34351ad487f142f9d6054cab42c7",
+      "result": "hash_match",
+      "blockchain_verified": false
+    }
+  ]
+}

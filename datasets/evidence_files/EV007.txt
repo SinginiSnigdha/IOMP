@@ -1,0 +1,4 @@
+SYNTHETIC FORENSIC TEST FILE
+Evidence: EV007
+Case: C001
+Simulated event 7; no real personal information.

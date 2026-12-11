@@ -1,0 +1,4 @@
+SYNTHETIC FORENSIC TEST FILE
+Evidence: EV006
+Case: C003
+Simulated event 6; no real personal information.

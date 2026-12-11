@@ -1,0 +1,4 @@
+SYNTHETIC FORENSIC TEST FILE
+Evidence: EV008
+Case: C002
+Simulated event 8; no real personal information.
